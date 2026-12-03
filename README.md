@@ -12,4 +12,4 @@ I'm Jordan Heller, a Product Manager.
 I want to to expand my skillset by becoming a well-rounded PM.
 
 ## Connect with me
-[[My LinkedIn](your-linkedin-url)](https://www.linkedin.com/in/hellerjordan/)
+(https://www.linkedin.com/in/hellerjordan/)
